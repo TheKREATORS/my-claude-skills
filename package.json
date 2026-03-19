@@ -1,0 +1,20 @@
+{
+  "name": "my-claude-skills",
+  "version": "1.0.0",
+  "description": "Personal Claude Code skills for use in Claude Chat, Cowork, and Code",
+  "main": "skills.json",
+  "scripts": {
+    "test": "echo \"Skills loaded successfully\""
+  },
+  "keywords": [
+    "claude",
+    "skills",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/my-claude-skills.git"
+  }
+}

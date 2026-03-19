@@ -1,0 +1,250 @@
+{
+  "version": "1.0.0",
+  "name": "my-claude-skills",
+  "displayName": "My Claude Skills",
+  "description": "Personal Claude Code skills exported and made available via skills.sh",
+  "author": "User",
+  "repository": "https://github.com/TheKREATORS/my-claude-skills",
+  "skills": {
+    "aside": {
+      "description": "aside skill",
+      "path": "skills/aside"
+    },
+    "brainstorm": {
+      "description": "brainstorm skill",
+      "path": "skills/brainstorm"
+    },
+    "build-fix": {
+      "description": "build-fix skill",
+      "path": "skills/build-fix"
+    },
+    "checkpoint": {
+      "description": "checkpoint skill",
+      "path": "skills/checkpoint"
+    },
+    "claw": {
+      "description": "claw skill",
+      "path": "skills/claw"
+    },
+    "code-review": {
+      "description": "code-review skill",
+      "path": "skills/code-review"
+    },
+    "cpp-build": {
+      "description": "cpp-build skill",
+      "path": "skills/cpp-build"
+    },
+    "cpp-review": {
+      "description": "cpp-review skill",
+      "path": "skills/cpp-review"
+    },
+    "cpp-test": {
+      "description": "cpp-test skill",
+      "path": "skills/cpp-test"
+    },
+    "devfleet": {
+      "description": "devfleet skill",
+      "path": "skills/devfleet"
+    },
+    "docs": {
+      "description": "docs skill",
+      "path": "skills/docs"
+    },
+    "e2e": {
+      "description": "e2e skill",
+      "path": "skills/e2e"
+    },
+    "eval": {
+      "description": "eval skill",
+      "path": "skills/eval"
+    },
+    "evolve": {
+      "description": "evolve skill",
+      "path": "skills/evolve"
+    },
+    "execute-plan": {
+      "description": "execute-plan skill",
+      "path": "skills/execute-plan"
+    },
+    "go-build": {
+      "description": "go-build skill",
+      "path": "skills/go-build"
+    },
+    "go-review": {
+      "description": "go-review skill",
+      "path": "skills/go-review"
+    },
+    "go-test": {
+      "description": "go-test skill",
+      "path": "skills/go-test"
+    },
+    "gradle-build": {
+      "description": "gradle-build skill",
+      "path": "skills/gradle-build"
+    },
+    "harness-audit": {
+      "description": "harness-audit skill",
+      "path": "skills/harness-audit"
+    },
+    "instinct-export": {
+      "description": "instinct-export skill",
+      "path": "skills/instinct-export"
+    },
+    "instinct-import": {
+      "description": "instinct-import skill",
+      "path": "skills/instinct-import"
+    },
+    "instinct-status": {
+      "description": "instinct-status skill",
+      "path": "skills/instinct-status"
+    },
+    "kotlin-build": {
+      "description": "kotlin-build skill",
+      "path": "skills/kotlin-build"
+    },
+    "kotlin-review": {
+      "description": "kotlin-review skill",
+      "path": "skills/kotlin-review"
+    },
+    "kotlin-test": {
+      "description": "kotlin-test skill",
+      "path": "skills/kotlin-test"
+    },
+    "learn-eval": {
+      "description": "learn-eval skill",
+      "path": "skills/learn-eval"
+    },
+    "learn": {
+      "description": "learn skill",
+      "path": "skills/learn"
+    },
+    "loop-start": {
+      "description": "loop-start skill",
+      "path": "skills/loop-start"
+    },
+    "loop-status": {
+      "description": "loop-status skill",
+      "path": "skills/loop-status"
+    },
+    "model-route": {
+      "description": "model-route skill",
+      "path": "skills/model-route"
+    },
+    "multi-backend": {
+      "description": "multi-backend skill",
+      "path": "skills/multi-backend"
+    },
+    "multi-execute": {
+      "description": "multi-execute skill",
+      "path": "skills/multi-execute"
+    },
+    "multi-frontend": {
+      "description": "multi-frontend skill",
+      "path": "skills/multi-frontend"
+    },
+    "multi-plan": {
+      "description": "multi-plan skill",
+      "path": "skills/multi-plan"
+    },
+    "multi-workflow": {
+      "description": "multi-workflow skill",
+      "path": "skills/multi-workflow"
+    },
+    "orchestrate": {
+      "description": "orchestrate skill",
+      "path": "skills/orchestrate"
+    },
+    "plan": {
+      "description": "plan skill",
+      "path": "skills/plan"
+    },
+    "pm2": {
+      "description": "pm2 skill",
+      "path": "skills/pm2"
+    },
+    "projects": {
+      "description": "projects skill",
+      "path": "skills/projects"
+    },
+    "promote": {
+      "description": "promote skill",
+      "path": "skills/promote"
+    },
+    "prompt-optimize": {
+      "description": "prompt-optimize skill",
+      "path": "skills/prompt-optimize"
+    },
+    "python-review": {
+      "description": "python-review skill",
+      "path": "skills/python-review"
+    },
+    "quality-gate": {
+      "description": "quality-gate skill",
+      "path": "skills/quality-gate"
+    },
+    "refactor-clean": {
+      "description": "refactor-clean skill",
+      "path": "skills/refactor-clean"
+    },
+    "resume-session": {
+      "description": "resume-session skill",
+      "path": "skills/resume-session"
+    },
+    "rust-build": {
+      "description": "rust-build skill",
+      "path": "skills/rust-build"
+    },
+    "rust-review": {
+      "description": "rust-review skill",
+      "path": "skills/rust-review"
+    },
+    "rust-test": {
+      "description": "rust-test skill",
+      "path": "skills/rust-test"
+    },
+    "save-session": {
+      "description": "save-session skill",
+      "path": "skills/save-session"
+    },
+    "sessions": {
+      "description": "sessions skill",
+      "path": "skills/sessions"
+    },
+    "setup-pm": {
+      "description": "setup-pm skill",
+      "path": "skills/setup-pm"
+    },
+    "skill-create": {
+      "description": "skill-create skill",
+      "path": "skills/skill-create"
+    },
+    "skill-health": {
+      "description": "skill-health skill",
+      "path": "skills/skill-health"
+    },
+    "tdd": {
+      "description": "tdd skill",
+      "path": "skills/tdd"
+    },
+    "test-coverage": {
+      "description": "test-coverage skill",
+      "path": "skills/test-coverage"
+    },
+    "update-codemaps": {
+      "description": "update-codemaps skill",
+      "path": "skills/update-codemaps"
+    },
+    "update-docs": {
+      "description": "update-docs skill",
+      "path": "skills/update-docs"
+    },
+    "verify": {
+      "description": "verify skill",
+      "path": "skills/verify"
+    },
+    "write-plan": {
+      "description": "write-plan skill",
+      "path": "skills/write-plan"
+    }
+  }
+}
